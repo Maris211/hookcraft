@@ -1,0 +1,22 @@
+# PRJ-IA-26006 — Hookcraft
+
+- **Estado**: Activo
+- **Inicio**: 2026-03-28
+- **Deadline**: 2026-04-11
+- **Área**: IA
+- **Stakeholders**: Lorenzo Risa Maristany
+- **Objetivo**: TypeScript SDK para Claude Code hooks — primero en npm con tipos, testing framework y CLI. Proyecto OSS para aplicar al programa Claude MAX de Anthropic.
+- **Entregables esperados**:
+  - [ ] npm package `hookcraft` publicado (v1.0.0)
+  - [ ] 10 hooks production-ready con tests
+  - [ ] CLI: `npx hookcraft init`
+  - [ ] Testing utilities (expectHookToBlock, expectHookToAllow)
+  - [ ] GitHub repo público con README profesional
+  - [ ] PR a awesome-claude-code
+  - [ ] Formulario Claude OSS enviado
+- **Proyectos relacionados**: PRJ-IA-26005_Nemoclaw, PRJ-IA-26002_Claude_Research_Pipeline
+- **Referencias externas**:
+  - Formulario OSS: https://claude.com/contact-sales/claude-for-oss
+  - NPM: https://www.npmjs.com/package/hookcraft (pendiente)
+  - GitHub: pendiente de crear
+- **Notas**: La base del SDK extrae código battle-tested de ~/.claude/helpers/hook-handler.cjs y router.js. Diferenciador clave: primer TypeScript SDK + testing framework en npm para Claude Code hooks.

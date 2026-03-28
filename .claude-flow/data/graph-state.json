@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "updatedAt": 1774730031849,
+  "nodeCount": 50,
+  "nodes": {
+    "mem-MEMORY-memory-md": {
+      "id": "mem-MEMORY-memory-md",
+      "category": "core",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031843
+    },
+    "mem-db_vectorizada_con_gemini_embedding----": {
+      "id": "mem-db_vectorizada_con_gemini_embedding----",
+      "category": "db_vectorizada_con_gemini_embedding",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-db_vectorizada_con_gemini_embedding-problema": {
+      "id": "mem-db_vectorizada_con_gemini_embedding-problema",
+      "category": "db_vectorizada_con_gemini_embedding",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-db_vectorizada_con_gemini_embedding-consideraciones": {
+      "id": "mem-db_vectorizada_con_gemini_embedding-consideraciones",
+      "category": "db_vectorizada_con_gemini_embedding",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-estrategia_claude_max_para_oss----": {
+      "id": "mem-estrategia_claude_max_para_oss----",
+      "category": "estrategia_claude_max_para_oss",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-estrategia_claude_max_para_oss-objetivo": {
+      "id": "mem-estrategia_claude_max_para_oss-objetivo",
+      "category": "estrategia_claude_max_para_oss",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-estrategia_claude_max_para_oss-recurso": {
+      "id": "mem-estrategia_claude_max_para_oss-recurso",
+      "category": "estrategia_claude_max_para_oss",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-estrategia_claude_max_para_oss-timeline": {
+      "id": "mem-estrategia_claude_max_para_oss-timeline",
+      "category": "estrategia_claude_max_para_oss",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-estrategia_claude_max_para_oss-estrategia": {
+      "id": "mem-estrategia_claude_max_para_oss-estrategia",
+      "category": "estrategia_claude_max_para_oss",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-feedback_hooks_verification----": {
+      "id": "mem-feedback_hooks_verification----",
+      "category": "feedback_hooks_verification",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-feedback_project_naming----": {
+      "id": "mem-feedback_project_naming----",
+      "category": "feedback_project_naming",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-feedback_workflow----": {
+      "id": "mem-feedback_workflow----",
+      "category": "feedback_workflow",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-herramientas_para_claude----": {
+      "id": "mem-herramientas_para_claude----",
+      "category": "herramientas_para_claude",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-herramientas_para_claude-superpower-project": {
+      "id": "mem-herramientas_para_claude-superpower-project",
+      "category": "herramientas_para_claude",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-herramientas_para_claude-everything-claude-code--ecc-": {
+      "id": "mem-herramientas_para_claude-everything-claude-code--ecc-",
+      "category": "herramientas_para_claude",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-herramientas_para_claude-nano-banana---skill-generador-": {
+      "id": "mem-herramientas_para_claude-nano-banana---skill-generador-",
+      "category": "herramientas_para_claude",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-preparacion_instalacion_nemoclaw----": {
+      "id": "mem-preparacion_instalacion_nemoclaw----",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031844
+    },
+    "mem-preparacion_instalacion_nemoclaw-contexto": {
+      "id": "mem-preparacion_instalacion_nemoclaw-contexto",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-preparacion_instalacion_nemoclaw-objetivo": {
+      "id": "mem-preparacion_instalacion_nemoclaw-objetivo",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta": {
+      "id": "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-preparacion_instalacion_nemoclaw-beneficios-esperados": {
+      "id": "mem-preparacion_instalacion_nemoclaw-beneficios-esperados",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-preparacion_instalacion_nemoclaw-pr-ximos-pasos": {
+      "id": "mem-preparacion_instalacion_nemoclaw-pr-ximos-pasos",
+      "category": "preparacion_instalacion_nemoclaw",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_automation_architecture----": {
+      "id": "mem-project_automation_architecture----",
+      "category": "project_automation_architecture",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_automation_architecture-las-7-capas": {
+      "id": "mem-project_automation_architecture-las-7-capas",
+      "category": "project_automation_architecture",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_automation_architecture-reglas-clave": {
+      "id": "mem-project_automation_architecture-reglas-clave",
+      "category": "project_automation_architecture",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_automation_architecture-proyectos-activos-con-esta-arq": {
+      "id": "mem-project_automation_architecture-proyectos-activos-con-esta-arq",
+      "category": "project_automation_architecture",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_delegation_system----": {
+      "id": "mem-project_delegation_system----",
+      "category": "project_delegation_system",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer----": {
+      "id": "mem-project_email_categorizer----",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer-datos-clave": {
+      "id": "mem-project_email_categorizer-datos-clave",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer-categor-as--10-": {
+      "id": "mem-project_email_categorizer-categor-as--10-",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer-comportamiento-lmarist8550": {
+      "id": "mem-project_email_categorizer-comportamiento-lmarist8550",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer-batching-moonshot": {
+      "id": "mem-project_email_categorizer-batching-moonshot",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_email_categorizer-obsidian-output": {
+      "id": "mem-project_email_categorizer-obsidian-output",
+      "category": "project_email_categorizer",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_obsidian_pkm----": {
+      "id": "mem-project_obsidian_pkm----",
+      "category": "project_obsidian_pkm",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_quality_hooks----": {
+      "id": "mem-project_quality_hooks----",
+      "category": "project_quality_hooks",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_skills_agents_integration----": {
+      "id": "mem-project_skills_agents_integration----",
+      "category": "project_skills_agents_integration",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure----": {
+      "id": "mem-project_structure----",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure-regla-de-oro--gobernanza-": {
+      "id": "mem-project_structure-regla-de-oro--gobernanza-",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure-proceso-obligatorio-al-crear-u": {
+      "id": "mem-project_structure-proceso-obligatorio-al-crear-u",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure-rutas-de-estado": {
+      "id": "mem-project_structure-rutas-de-estado",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure--reas--c-digos-": {
+      "id": "mem-project_structure--reas--c-digos-",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_structure-estado-del-registro--2026-03-2": {
+      "id": "mem-project_structure-estado-del-registro--2026-03-2",
+      "category": "project_structure",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031845
+    },
+    "mem-project_study_system----": {
+      "id": "mem-project_study_system----",
+      "category": "project_study_system",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-project_weekly_audit----": {
+      "id": "mem-project_weekly_audit----",
+      "category": "project_weekly_audit",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-reference_claude_code_docs----": {
+      "id": "mem-reference_claude_code_docs----",
+      "category": "reference_claude_code_docs",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-reference_moonshot_api----": {
+      "id": "mem-reference_moonshot_api----",
+      "category": "reference_moonshot_api",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-rule_to_implement_ulrathink----": {
+      "id": "mem-rule_to_implement_ulrathink----",
+      "category": "rule_to_implement_ulrathink",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-rule_to_implement_ulrathink-imagen-de-referencia": {
+      "id": "mem-rule_to_implement_ulrathink-imagen-de-referencia",
+      "category": "rule_to_implement_ulrathink",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-rule_to_implement_ulrathink-notas": {
+      "id": "mem-rule_to_implement_ulrathink-notas",
+      "category": "rule_to_implement_ulrathink",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    },
+    "mem-user_profile----": {
+      "id": "mem-user_profile----",
+      "category": "user_profile",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1774730031846
+    }
+  },
+  "edges": [
+    {
+      "sourceId": "mem-db_vectorizada_con_gemini_embedding----",
+      "targetId": "mem-db_vectorizada_con_gemini_embedding-problema",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-db_vectorizada_con_gemini_embedding-problema",
+      "targetId": "mem-db_vectorizada_con_gemini_embedding-consideraciones",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-estrategia_claude_max_para_oss----",
+      "targetId": "mem-estrategia_claude_max_para_oss-objetivo",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-estrategia_claude_max_para_oss-objetivo",
+      "targetId": "mem-estrategia_claude_max_para_oss-recurso",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-estrategia_claude_max_para_oss-recurso",
+      "targetId": "mem-estrategia_claude_max_para_oss-timeline",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-estrategia_claude_max_para_oss-timeline",
+      "targetId": "mem-estrategia_claude_max_para_oss-estrategia",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-herramientas_para_claude----",
+      "targetId": "mem-herramientas_para_claude-superpower-project",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-herramientas_para_claude-superpower-project",
+      "targetId": "mem-herramientas_para_claude-everything-claude-code--ecc-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-herramientas_para_claude-everything-claude-code--ecc-",
+      "targetId": "mem-herramientas_para_claude-nano-banana---skill-generador-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-preparacion_instalacion_nemoclaw----",
+      "targetId": "mem-preparacion_instalacion_nemoclaw-contexto",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-preparacion_instalacion_nemoclaw-contexto",
+      "targetId": "mem-preparacion_instalacion_nemoclaw-objetivo",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-preparacion_instalacion_nemoclaw-objetivo",
+      "targetId": "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta",
+      "targetId": "mem-preparacion_instalacion_nemoclaw-beneficios-esperados",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-preparacion_instalacion_nemoclaw-beneficios-esperados",
+      "targetId": "mem-preparacion_instalacion_nemoclaw-pr-ximos-pasos",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_automation_architecture----",
+      "targetId": "mem-project_automation_architecture-las-7-capas",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_automation_architecture-las-7-capas",
+      "targetId": "mem-project_automation_architecture-reglas-clave",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_automation_architecture-reglas-clave",
+      "targetId": "mem-project_automation_architecture-proyectos-activos-con-esta-arq",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_email_categorizer----",
+      "targetId": "mem-project_email_categorizer-datos-clave",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_email_categorizer-datos-clave",
+      "targetId": "mem-project_email_categorizer-categor-as--10-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_email_categorizer-categor-as--10-",
+      "targetId": "mem-project_email_categorizer-comportamiento-lmarist8550",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_email_categorizer-comportamiento-lmarist8550",
+      "targetId": "mem-project_email_categorizer-batching-moonshot",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_email_categorizer-batching-moonshot",
+      "targetId": "mem-project_email_categorizer-obsidian-output",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_structure----",
+      "targetId": "mem-project_structure-regla-de-oro--gobernanza-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_structure-regla-de-oro--gobernanza-",
+      "targetId": "mem-project_structure-proceso-obligatorio-al-crear-u",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_structure-proceso-obligatorio-al-crear-u",
+      "targetId": "mem-project_structure-rutas-de-estado",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_structure-rutas-de-estado",
+      "targetId": "mem-project_structure--reas--c-digos-",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-project_structure--reas--c-digos-",
+      "targetId": "mem-project_structure-estado-del-registro--2026-03-2",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-rule_to_implement_ulrathink----",
+      "targetId": "mem-rule_to_implement_ulrathink-imagen-de-referencia",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-rule_to_implement_ulrathink-imagen-de-referencia",
+      "targetId": "mem-rule_to_implement_ulrathink-notas",
+      "type": "temporal",
+      "weight": 0.5
+    },
+    {
+      "sourceId": "mem-estrategia_claude_max_para_oss----",
+      "targetId": "mem-estrategia_claude_max_para_oss-objetivo",
+      "type": "similar",
+      "weight": 0.41379310344827586
+    }
+  ],
+  "pageRanks": {
+    "mem-MEMORY-memory-md": 0.009728452052742493,
+    "mem-db_vectorizada_con_gemini_embedding----": 0.009728452052742493,
+    "mem-db_vectorizada_con_gemini_embedding-problema": 0.017997628657050558,
+    "mem-db_vectorizada_con_gemini_embedding-consideraciones": 0.025026423940784366,
+    "mem-estrategia_claude_max_para_oss----": 0.009728452052742493,
+    "mem-estrategia_claude_max_para_oss-objetivo": 0.017997628657050558,
+    "mem-estrategia_claude_max_para_oss-recurso": 0.025026423940784366,
+    "mem-estrategia_claude_max_para_oss-timeline": 0.031000916669751112,
+    "mem-estrategia_claude_max_para_oss-estrategia": 0.036079255682016934,
+    "mem-feedback_hooks_verification----": 0.009728452052742493,
+    "mem-feedback_project_naming----": 0.009728452052742493,
+    "mem-feedback_workflow----": 0.009728452052742493,
+    "mem-herramientas_para_claude----": 0.009728452052742493,
+    "mem-herramientas_para_claude-superpower-project": 0.017997628657050558,
+    "mem-herramientas_para_claude-everything-claude-code--ecc-": 0.025026423940784366,
+    "mem-herramientas_para_claude-nano-banana---skill-generador-": 0.031000916669751112,
+    "mem-preparacion_instalacion_nemoclaw----": 0.009728452052742493,
+    "mem-preparacion_instalacion_nemoclaw-contexto": 0.017997628657050558,
+    "mem-preparacion_instalacion_nemoclaw-objetivo": 0.025026423940784366,
+    "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta": 0.031000916669751112,
+    "mem-preparacion_instalacion_nemoclaw-beneficios-esperados": 0.036079255682016934,
+    "mem-preparacion_instalacion_nemoclaw-pr-ximos-pasos": 0.04039585445438465,
+    "mem-project_automation_architecture----": 0.009728452052742493,
+    "mem-project_automation_architecture-las-7-capas": 0.017997628657050558,
+    "mem-project_automation_architecture-reglas-clave": 0.025026423940784366,
+    "mem-project_automation_architecture-proyectos-activos-con-esta-arq": 0.031000916669751112,
+    "mem-project_delegation_system----": 0.009728452052742493,
+    "mem-project_email_categorizer----": 0.009728452052742493,
+    "mem-project_email_categorizer-datos-clave": 0.017997628657050558,
+    "mem-project_email_categorizer-categor-as--10-": 0.025026423940784366,
+    "mem-project_email_categorizer-comportamiento-lmarist8550": 0.031000916669751112,
+    "mem-project_email_categorizer-batching-moonshot": 0.036079255682016934,
+    "mem-project_email_categorizer-obsidian-output": 0.04039585445438465,
+    "mem-project_obsidian_pkm----": 0.009728452052742493,
+    "mem-project_quality_hooks----": 0.009728452052742493,
+    "mem-project_skills_agents_integration----": 0.009728452052742493,
+    "mem-project_structure----": 0.009728452052742493,
+    "mem-project_structure-regla-de-oro--gobernanza-": 0.017997628657050558,
+    "mem-project_structure-proceso-obligatorio-al-crear-u": 0.025026423940784366,
+    "mem-project_structure-rutas-de-estado": 0.031000916669751112,
+    "mem-project_structure--reas--c-digos-": 0.036079255682016934,
+    "mem-project_structure-estado-del-registro--2026-03-2": 0.04039585445438465,
+    "mem-project_study_system----": 0.009728452052742493,
+    "mem-project_weekly_audit----": 0.009728452052742493,
+    "mem-reference_claude_code_docs----": 0.009728452052742493,
+    "mem-reference_moonshot_api----": 0.009728452052742493,
+    "mem-rule_to_implement_ulrathink----": 0.009728452052742493,
+    "mem-rule_to_implement_ulrathink-imagen-de-referencia": 0.017997628657050558,
+    "mem-rule_to_implement_ulrathink-notas": 0.025026423940784366,
+    "mem-user_profile----": 0.009728452052742493
+  }
+}

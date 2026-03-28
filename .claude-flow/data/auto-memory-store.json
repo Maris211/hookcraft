@@ -1,0 +1,652 @@
+[
+  {
+    "id": "mem-MEMORY-memory-md",
+    "key": "memory-md",
+    "content": "| Fichero | Tipo | Descripción |\n|---|---|---|\n| [user_profile.md](user_profile.md) | user | Perfil profesional: Lorenzo Risa Maristany, AI Engineering transition, Python/TS stack |\n| [project_structure.md](project_structure.md) | project | TODOS los proyectos usan PRJ-AREA-YYNNN sin excepción — proceso: registro → carpeta → _INFO.md → actualizar registro |\n| [feedback_workflow.md](feedback_workflow.md) | feedback | Boris/Ralph framework: lessons.md, tasks/todo.md, demand elegance, autonomous bu",
+    "summary": "MEMORY.md",
+    "namespace": "core",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/MEMORY.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031843
+  },
+  {
+    "id": "mem-db_vectorizada_con_gemini_embedding----",
+    "key": "-",
+    "content": "name: db_vectorizada_con_gemini_embedding\ndescription: Discute sobre el problema de memoria y trabajo y la necesidad de una DB vectorizada\ntype: project\n---",
+    "summary": "---",
+    "namespace": "db_vectorizada_con_gemini_embedding",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/db_vectorizada_con_gemini_embedding.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-db_vectorizada_con_gemini_embedding-problema",
+    "key": "problema",
+    "content": "Creo que tenemos un problema de memoria y de trabajo. No sé hasta qué punto deberíamos preparar una estrategia de guardar información de manera vectorizada para mejorar la realización de tareas.",
+    "summary": "Problema",
+    "namespace": "db_vectorizada_con_gemini_embedding",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/db_vectorizada_con_gemini_embedding.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-db_vectorizada_con_gemini_embedding-consideraciones",
+    "key": "consideraciones",
+    "content": "- Obsidian como base de ideas y memoria centralizada\n- ¿Es necesario tener un Vector DB o no?\n- Investigar tipos de RAGs disponibles actualmente\n\n**Why:**\nEs importante abordar el problema de memoria y trabajo para mejorar la eficiencia de las tareas.\n\n**How to apply:**\nInvestigar y evaluar la viabilidad de implementar una DB vectorizada con Gemini Embedding para mejorar la gestión de memoria y rendimiento.",
+    "summary": "Consideraciones",
+    "namespace": "db_vectorizada_con_gemini_embedding",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/db_vectorizada_con_gemini_embedding.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-estrategia_claude_max_para_oss----",
+    "key": "-",
+    "content": "name: estrategia_claude_max_para_oss\ndescription: Plan para obtener acceso a Claude MAX para proyectos OSS\ntype: project\n---",
+    "summary": "---",
+    "namespace": "estrategia_claude_max_para_oss",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/estrategia_claude_max_para_oss.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-estrategia_claude_max_para_oss-objetivo",
+    "key": "objetivo",
+    "content": "Obtener acceso a Claude MAX para proyectos de código abierto (OSS).",
+    "summary": "Objetivo",
+    "namespace": "estrategia_claude_max_para_oss",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/estrategia_claude_max_para_oss.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-estrategia_claude_max_para_oss-recurso",
+    "key": "recurso",
+    "content": "- [Formulario de contacto](https://claude.com/contact-sales/claude-for-oss)",
+    "summary": "Recurso",
+    "namespace": "estrategia_claude_max_para_oss",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/estrategia_claude_max_para_oss.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-estrategia_claude_max_para_oss-timeline",
+    "key": "timeline",
+    "content": "Plazo: 2 semanas",
+    "summary": "Timeline",
+    "namespace": "estrategia_claude_max_para_oss",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/estrategia_claude_max_para_oss.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-estrategia_claude_max_para_oss-estrategia",
+    "key": "estrategia",
+    "content": "Preparar propuesta de aplicación para Claude MAX con énfasis en OpenClaw como proyecto OSS.\n\n**Why:**\nEs necesario para mejorar la eficiencia y la calidad del proyecto OSS.\n\n**How to apply:**\n1. Completar el formulario de contacto para solicitar acceso.\n2. Enfocarse en la propuesta de OpenClaw para demostrar la relevancia de Claude MAX en OSS.",
+    "summary": "Estrategia",
+    "namespace": "estrategia_claude_max_para_oss",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/estrategia_claude_max_para_oss.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-feedback_hooks_verification----",
+    "key": "-",
+    "content": "name: Verificar implementación de hooks vs configuración\ndescription: Los hooks en settings.json pueden estar configurados pero sin handler real en hook-handler.cjs — siempre cruzar ambos\ntype: feedback\n---\n\nSiempre cross-check settings.json hooks contra los handlers reales en hook-handler.cjs.\n\n**Why:** En la sesión de 2026-03-28, `pre-edit` estaba configurado en settings.json (matcher Write|Edit|MultiEdit) pero el handler en hook-handler.cjs no existía — el hook se ejecutaba pero no hacía nada",
+    "summary": "---",
+    "namespace": "feedback_hooks_verification",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/feedback_hooks_verification.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-feedback_project_naming----",
+    "key": "-",
+    "content": "name: feedback_project_naming\ndescription: TODOS los proyectos usan PRJ-AREA-YYNNN — nunca crear carpeta de proyecto sin este proceso\ntype: feedback\n---\n\nNunca crear una carpeta de proyecto sin seguir el proceso de gobernanza completo.\n\n**Why:** En 2026-03-28 se creó `hookcraft/` como carpeta suelta sin prefijo PRJ. La regla en project-structure.md decía \"repos de código van sin prefijo PRJ\" — esto era incorrecto. La realidad del sistema es que TODOS los proyectos usan PRJ-AREA-YYNNN, incluyendo",
+    "summary": "---",
+    "namespace": "feedback_project_naming",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/feedback_project_naming.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-feedback_workflow----",
+    "key": "-",
+    "content": "name: Workflow Orchestration — Boris/Ralph framework integrado\ndescription: El usuario quiere el workflow de Boris (Ralph) integrado: lessons.md, tasks/todo.md, elegance, autonomous bug fixing\ntype: feedback\n---\n\nIntegrar el framework de Boris (Ralph) en todas las sesiones:\n\n1. **lessons.md**: después de cualquier corrección, actualizar `tasks/lessons.md` del proyecto con el patrón. Revisar al inicio de sesión.\n2. **tasks/todo.md**: usar para tareas complejas (3+ pasos). Añadir `## Review` al fi",
+    "summary": "---",
+    "namespace": "feedback_workflow",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/feedback_workflow.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-herramientas_para_claude----",
+    "key": "-",
+    "content": "name: herramientas_para_claude\ndescription: Estado de evaluación de herramientas para Claude Code — ECC integrado, Superpower cerrado, Nano Banana instalado\ntype: reference\n---",
+    "summary": "---",
+    "namespace": "herramientas_para_claude",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/herramientas_para_claude.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-herramientas_para_claude-superpower-project",
+    "key": "superpower-project",
+    "content": "- **Estado**: Evaluado y cerrado (2026-03-28)\n- Las funcionalidades clave (subagentes, auto-review) ya están cubiertas por el stack actual (Ruflo, claude-flow, skills ECC)\n- No se integra",
+    "summary": "Superpower Project",
+    "namespace": "herramientas_para_claude",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/herramientas_para_claude.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-herramientas_para_claude-everything-claude-code--ecc-",
+    "key": "everything-claude-code-ecc-",
+    "content": "- **Estado**: ✅ Integrado completamente (2026-03-28)\n- Batch 1-3 completados: cost-aware-llm-pipeline, continuous-learning-v2, agent-eval, security-review, tdd-workflow, mcp-server-patterns, architecture-decision-records, agentic-engineering, pytorch-patterns\n- Comandos instalados: /model-route, /learn, /evolve, /verify",
+    "summary": "Everything Claude Code (ECC)",
+    "namespace": "herramientas_para_claude",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/herramientas_para_claude.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-herramientas_para_claude-nano-banana---skill-generador-",
+    "key": "nano-banana-skill-generador-de-prompts",
+    "content": "- **Estado**: ✅ Instalado (2026-03-28)\n- Path: `~/.claude/skills/nano-banana-prompts.md`\n- Genera prompts hiper-realistas para imágenes (documentos en Obsidian RESOURCES)\n- Uso: pedir un prompt de imagen y se aplica el formato automáticamente",
+    "summary": "Nano Banana — Skill generador de prompts",
+    "namespace": "herramientas_para_claude",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/herramientas_para_claude.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw----",
+    "key": "-",
+    "content": "name: preparacion_instalacion_nemoclaw\ndescription: Preparación para la instalación de Nemoclaw y su integración con Claude Code\ntype: project\n---",
+    "summary": "---",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031844
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw-contexto",
+    "key": "contexto",
+    "content": "El lunes 30-03-2026 haremos la instalación y preparación de Nemoclaw (OpenClaw modificado por NVIDIA para ser más seguro).",
+    "summary": "Contexto",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw-objetivo",
+    "key": "objetivo",
+    "content": "Entender cómo se hará la conexión con Claude Code.",
+    "summary": "Objetivo",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw-arquitectura-propuesta",
+    "key": "arquitectura-propuesta",
+    "content": "- Nemoclaw será el **agente orquestrador** principal\n- Lanzará diferentes agentes en Claude Code\n- Claude Code mantendrá su estructura actual de agentes\n- Optimizar todos los recursos\n- No depender de recursos externos",
+    "summary": "Arquitectura propuesta",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw-beneficios-esperados",
+    "key": "beneficios-esperados",
+    "content": "- Control de todos los proyectos activos\n- Lanzar proyectos nuevos de manera automática\n- Más proactiva e iterativa\n- Capacidad de iteración sin intervención manual",
+    "summary": "Beneficios esperados",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-preparacion_instalacion_nemoclaw-pr-ximos-pasos",
+    "key": "pr-ximos-pasos",
+    "content": "- **Entrenamiento del agente Nemoclaw** en gestión y optimización de recursos\n- Definir gobierno y forma de trabajo\n- Validación de resultados",
+    "summary": "Próximos pasos",
+    "namespace": "preparacion_instalacion_nemoclaw",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/preparacion_instalacion_nemoclaw.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_automation_architecture----",
+    "key": "-",
+    "content": "name: Arquitectura de automatización personal\ndescription: Las 7 capas y componentes estándar que SIEMPRE se usan en proyectos de automatización personal\ntype: project\n---\n\nArquitectura estándar definida en sesión de Marzo 2026. Documento completo en `~/Documents/02_Programming/00_Sistema/ARQUITECTURA.md`.",
+    "summary": "---",
+    "namespace": "project_automation_architecture",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_automation_architecture.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_automation_architecture-las-7-capas",
+    "key": "las-7-capas",
+    "content": "1. **TRIGGERS** — launchd (autónomo), Claude hooks (interactivo), CLI manual\n2. **SECRETS** — macOS Keychain + Python `keyring` (nunca .env en repos)\n3. **ORCHESTRATION** — n8n solo para workflows multi-API; Python scripts para flujos lineales\n4. **COMPUTE** — Python 3.x + Anthropic/Moonshot SDK + librerías de dominio\n5. **DATA** — SQLite (local rápido), LanceDB (vector/semántico), Notion (cross-device)\n6. **OBSERVABILITY** — logs en ./logs/, Langfuse (LLM tracing), Telegram (notificaciones)\n7. ",
+    "summary": "Las 7 Capas",
+    "namespace": "project_automation_architecture",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_automation_architecture.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_automation_architecture-reglas-clave",
+    "key": "reglas-clave",
+    "content": "- **launchd reemplaza Railway y cron manual** — todo scheduling local usa launchd (`~/Library/LaunchAgents/com.lorenzo.*.plist`)\n- **Obsidian /INBOX/ es input del usuario** (captura GTD), NO output de scripts. Los scripts escriben en `/AREAS/<dominio>/`\n- **Obsidian REST API** guardada en Keychain (`obsidian/API_KEY`). Fallback a filesystem si Obsidian no está abierto\n- **Shared utils** en `~/Documents/02_Programming/00_Sistema/shared-utils/`: keychain.py, notifications.py, obsidian.py\n- **Estru",
+    "summary": "Reglas clave",
+    "namespace": "project_automation_architecture",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_automation_architecture.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_automation_architecture-proyectos-activos-con-esta-arq",
+    "key": "proyectos-activos-con-esta-arquitectura",
+    "content": "| Proyecto | Schedule launchd | Output Obsidian | Output Notion |\n|---|---|---|---|\n| Research Pipeline (PRJ-IA-26002) | Lun+Jue 08:00 | /AREAS/Research/ | — |\n| Job Hunter (PRJ-CAR-26001) | L/X/V 08:00 | /AREAS/Career/ | Job Tracker DB |\n| CFO Finanzas (PRJ-FIN-26001) | Diario 08:30 | /AREAS/Finance/ | Transactions DB |\n\n**Why:** Proyectos anteriores usaban Railway, cron manual y .env en repos — silos sin integración. Esta arquitectura unifica scheduling, secrets y outputs en un estándar cohere",
+    "summary": "Proyectos activos con esta arquitectura",
+    "namespace": "project_automation_architecture",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_automation_architecture.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_delegation_system----",
+    "key": "-",
+    "content": "name: project_delegation_system\ndescription: Mejoras al sistema de delegación de agentes — router.js, delegation.md, pipeline-suggest command\ntype: project\n---\n\nSistema de delegación de agentes mejorado en sesión 2026-03-28.\n\n**Why:** La delegación era advisory (recomendaciones ignoradas). El router usaba first-match-wins con patrones incorrectos. No había pipeline templates ni agentes Ruflo especializados en las cadenas.\n\n**Cambios aplicados:**\n\n1. `~/.claude/helpers/router.js`\n   - Scoring acu",
+    "summary": "---",
+    "namespace": "project_delegation_system",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_delegation_system.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer----",
+    "key": "-",
+    "content": "name: project_email_categorizer\ndescription: Email Categorizer PRJ-UTIL-26001 — setup completo, categorías, schedule, troubleshooting\ntype: project\n---\n\nPipeline de categorización automática de emails con Moonshot AI. Estado: producción desde 2026-03-28.\n\n**Why:** Categorizar emails de dos cuentas Gmail (lorenzorima + lmarist8550) y aplicar labels visibles en Apple Mail como carpetas `auto/categoria`.\n\n**How to apply:** Al tocar este proyecto, verificar `src/config.py` para categorías y `cron_ca",
+    "summary": "---",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer-datos-clave",
+    "key": "datos-clave",
+    "content": "- **Path**: `~/Documents/02_Programming/01_Projects/01_Active/PRJ-UTIL-26001_Email_Categorizer/`\n- **Schedule**: launchd 07:30 y 19:30 (`com.lorenzo.email-categorizer.plist`)\n- **venv**: `~/Documents/02_Programming/.venv/` (compartido, NO dentro del proyecto)\n- **Moonshot**: `api.moonshot.ai/v1` (NO .cn), modelo `moonshot-v1-8k`\n- **Keychain service**: `email-categorizer`, key `MOONSHOT_API_KEY`\n- **Telegram bot**: `telegram-email`\n- **Gmail scopes**: `gmail.modify` (necesario para aplicar label",
+    "summary": "Datos clave",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer-categor-as--10-",
+    "key": "categor-as-10-",
+    "content": "`ofertas_empleo`, `ia_tech`, `trabajo`, `aprendizaje`, `finanzas`, `compras`, `salud`, `social`, `notificaciones`, `otros`",
+    "summary": "Categorías (10)",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer-comportamiento-lmarist8550",
+    "key": "comportamiento-lmarist8550",
+    "content": "lmarist8550@gmail.com tiene 0 emails nuevos siempre — Gmail importa sus emails a lorenzorima via \"Añadir cuenta\". Los mismos IDs ya están en DB. No es un bug.",
+    "summary": "Comportamiento lmarist8550",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer-batching-moonshot",
+    "key": "batching-moonshot",
+    "content": "Procesa en batches de 20 emails por llamada API. Retry exponencial en 429: 5s → 10s → 20s.",
+    "summary": "Batching Moonshot",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_email_categorizer-obsidian-output",
+    "key": "obsidian-output",
+    "content": "Escribe `AREAS/Email/YYYY-MM-DD-emails.md` en cada ejecución via `shared-utils/obsidian.py`.\nGovernance doc: `AREAS/System/obsidian-scripts-gobierno.md`.",
+    "summary": "Obsidian output",
+    "namespace": "project_email_categorizer",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_email_categorizer.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_obsidian_pkm----",
+    "key": "-",
+    "content": "name: project_obsidian_pkm\ndescription: Sistema PKM Obsidian — vault Memory en iCloud, estructura TO BE, roadmap y templates creados 2026-03-28\ntype: project\n---\n\nVault Obsidian activo en iCloud: `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Memory/`\n\n**Why:** Obsidian es el hub central de vida de Lorenzo — proyectos, carrera, estudios, personal. Vault sincronizado via iCloud → accesible desde todos los dispositivos.\n\n**Estructura TO BE**:\n- `_INBOX/Lorenzo/processed/` — captura entra",
+    "summary": "---",
+    "namespace": "project_obsidian_pkm",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_obsidian_pkm.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_quality_hooks----",
+    "key": "-",
+    "content": "name: Sistema de hooks de calidad en Claude Code\ndescription: Hooks de calidad implementados en ~/.claude: pre-edit (secrets), post-edit (pytest hint), stop-check (output quality)\ntype: project\n---\n\nSistema de quality gates implementado el 2026-03-28 en `~/.claude/helpers/hook-handler.cjs`.\n\n**Hooks activos:**\n- `pre-edit`: detecta secrets hardcoded (AWS, sk-, Stripe, password=, api_key=, token=) → bloquea con exit 1\n- `post-edit`: si se edita `.py` en proyecto con pytest → inyecta `[QUALITY]` r",
+    "summary": "---",
+    "namespace": "project_quality_hooks",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_quality_hooks.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_skills_agents_integration----",
+    "key": "-",
+    "content": "name: skills_agents_integration\ndescription: Integración skills↔agentes completada — Bucket A estático en agentes, Bucket B inyección dinámica, hook route con skill hints, governance Obsidian\ntype: project\n---\n\nIntegración completa del sistema skills↔agentes implementada el 2026-03-28.\n\n**Qué se hizo:**\n- 6 agentes core actualizados con skills embebidas (Bucket A estático)\n- `delegation.md` actualizado con tabla de inyección dinámica (Bucket B)\n- `hook-handler.cjs` `route` case mejorado: detecta",
+    "summary": "---",
+    "namespace": "project_skills_agents_integration",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_skills_agents_integration.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure----",
+    "key": "-",
+    "content": "name: Estructura de carpetas — ~/Documents/02_Programming/\ndescription: Rutas y nomenclatura obligatoria para proyectos. TODOS usan PRJ-AREA-YYNNN sin excepciones.\ntype: project\n---",
+    "summary": "---",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure-regla-de-oro--gobernanza-",
+    "key": "regla-de-oro-gobernanza-",
+    "content": "**TODOS los proyectos** — código, formales, scripts, librerías OSS — usan el formato:\n```\nPRJ-AREA-YYNNN_Nombre_Proyecto/\n```\n\nNo existe ninguna excepción. Un repo de código npm también es PRJ-AREA-YYNNN.",
+    "summary": "Regla de oro (GOBERNANZA)",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure-proceso-obligatorio-al-crear-u",
+    "key": "proceso-obligatorio-al-crear-un-proyecto",
+    "content": "1. Leer `~/Documents/02_Programming/00_Sistema/_REGISTRO_PROYECTOS.md` → obtener siguiente ID\n2. Crear carpeta con nombre `PRJ-AREA-YYNNN_Nombre/` en la ruta correcta\n3. Copiar plantilla `~/Documents/02_Programming/00_Sistema/_PLANTILLAS/_PLANTILLA_PROYECTO/_INFO.md`\n4. Rellenar `_INFO.md` con metadata\n5. Actualizar `_REGISTRO_PROYECTOS.md` con el nuevo proyecto\n\n**NUNCA** crear una carpeta suelta sin este proceso.",
+    "summary": "Proceso obligatorio al crear un proyecto",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure-rutas-de-estado",
+    "key": "rutas-de-estado",
+    "content": "- Activos → `~/Documents/02_Programming/01_Projects/01_Active/PRJ-AREA-YYNNN_Nombre/`\n- Pausados → `~/Documents/02_Programming/01_Projects/02_Stopped/`\n- Cerrados → `~/Documents/02_Programming/01_Projects/03_Closed/`\n- Meta-docs → `~/Documents/02_Programming/00_Sistema/`",
+    "summary": "Rutas de estado",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure--reas--c-digos-",
+    "key": "-reas-c-digos-",
+    "content": "| Código | Dominio |\n|--------|---------|\n| IA | AI, Claude Code, LLMs, automatización |\n| CAR | Carrera, empleo, desarrollo profesional |\n| FIN | Finanzas personales |\n| UTIL | Utilidades/herramientas de uso general |\n| DATA | Datos, analytics, ML pipelines |\n| DEP | Deportes, salud |\n| PER | Personal |",
+    "summary": "Áreas (códigos)",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_structure-estado-del-registro--2026-03-2",
+    "key": "estado-del-registro-2026-03-28-",
+    "content": "Último ID asignado por área según `_REGISTRO_PROYECTOS.md`:\n- IA: PRJ-IA-26005 (Nemoclaw en directorio, no en registro) → próximo libre: **PRJ-IA-26006**\n- CAR: PRJ-CAR-26001 → próximo libre: PRJ-CAR-26002\n- FIN: PRJ-FIN-26001 → próximo libre: PRJ-FIN-26002\n- UTIL: PRJ-UTIL-26001 (Email_Categorizer, no en registro) → próximo libre: PRJ-UTIL-26002\n\n**Why:** En 2026-03-28 se creó `hookcraft/` sin PRJ prefix — error de gobernanza. La memoria previa decía \"repos de código sin prefijo\" lo cual era in",
+    "summary": "Estado del registro (2026-03-28)",
+    "namespace": "project_structure",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_structure.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031845
+  },
+  {
+    "id": "mem-project_study_system----",
+    "key": "-",
+    "content": "name: Sistema de estudio NotebookLM + Obsidian + Tracking\ndescription: Arquitectura completa del sistema de estudio automatizado: templates Obsidian, tracking semanal, cron viernes\ntype: project\n---\n\nSistema montado el 27 marzo 2026.\n\n**Archivos clave:**\n- `~/Documents/01_Studies/00_Planning/Estrategia_NotebookLM_y_Tracking.md` — arquitectura AS IS/TO BE\n- `~/Documents/01_Studies/00_Planning/NotebookLM_Prompts_CheatSheet.md` — prompts de referencia\n- `~/Documents/01_Studies/00_Planning/tracking/",
+    "summary": "---",
+    "namespace": "project_study_system",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_study_system.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-project_weekly_audit----",
+    "key": "-",
+    "content": "name: Weekly Audit System\ndescription: Sistema de auditoría semanal automatizada de ~/Documents — lunes 09:00, launchd + Python + Obsidian + Telegram\ntype: project\n---\n\nSistema de auditoría semanal instalado el 2026-03-28.\n\n**Trigger:** launchd — lunes 09:00 hora española\n\n**Por qué:** Mantener la estructura de ~/Documents limpia sin revisiones manuales. Detecta automáticamente lo que se auditó manualmente el 2026-03-28.\n\n**Archivos:**\n- `~/.claude/helpers/weekly-audit.py` — script principal (5 ",
+    "summary": "---",
+    "namespace": "project_weekly_audit",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/project_weekly_audit.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-reference_claude_code_docs----",
+    "key": "-",
+    "content": "name: Claude Code docs location\ndescription: Dónde está la documentación de features de Claude Code y cómo mantenerla actualizada\ntype: reference\n---\n\nDocumentación de Claude Code en `~/Documents/02_Programming/00_Sistema/Claude_Code/`:\n- `features.md` — features actuales, estado, planes, setup, cuándo usar cada una\n- `README.md` — índice + instrucciones de mantenimiento\n\n**Setup actual (2026-03-28)**: Dispatch activo, Remote Control disponible, Computer Use activo. Channels pendiente.\n\n**Cómo m",
+    "summary": "---",
+    "namespace": "reference_claude_code_docs",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/reference_claude_code_docs.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-reference_moonshot_api----",
+    "key": "-",
+    "content": "name: reference_moonshot_api\ndescription: Configuración correcta de Moonshot API — endpoint internacional vs China\ntype: reference\n---\n\nCuenta de Lorenzo en **platform.moonshot.ai** (plataforma internacional, no .cn).\n\nURL correcta: `https://api.moonshot.ai/v1/chat/completions`\nKey en Keychain: service=`job-hunter`, key=`MOONSHOT_API_KEY`\n\n**Por qué importa:** Las plataformas .ai y .cn son completamente independientes. Keys de una no funcionan en la otra. Usar .cn con key de .ai da 401 Invalid A",
+    "summary": "---",
+    "namespace": "reference_moonshot_api",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/reference_moonshot_api.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-rule_to_implement_ulrathink----",
+    "key": "-",
+    "content": "name: rule_to_implement_ulrathink\ndescription: Regla de implementación para Ultrathink con imagen de referencia\ntype: project\n---",
+    "summary": "---",
+    "namespace": "rule_to_implement_ulrathink",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/rule_to_implement_ulrathink.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-rule_to_implement_ulrathink-imagen-de-referencia",
+    "key": "imagen-de-referencia",
+    "content": "![Imagen de Referencia](IMG_0992.jpeg)",
+    "summary": "Imagen de Referencia",
+    "namespace": "rule_to_implement_ulrathink",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/rule_to_implement_ulrathink.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-rule_to_implement_ulrathink-notas",
+    "key": "notas",
+    "content": "También conocida como una implementación de Ultrathink.\n\n**Why:** Implementar esta regla mejorará la eficiencia del sistema Ultrathink.\n**How to apply:** Seguidamente se debe integrar esta regla en el proceso de trabajo actual.",
+    "summary": "Notas",
+    "namespace": "rule_to_implement_ulrathink",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/rule_to_implement_ulrathink.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  },
+  {
+    "id": "mem-user_profile----",
+    "key": "-",
+    "content": "name: Lorenzo Risa Maristany — perfil profesional\ndescription: Perfil, background, objetivos y stack técnico del usuario\ntype: user\n---\n\n- **Nombre**: Lorenzo Risa Maristany\n- **Background**: Ingeniero Industrial (UPC Barcelona + Politecnico di Torino)\n- **Actual**: Strategy & Operations consultant en Deloitte (~2.5 años)\n- **Transición**: plan de 9 meses (Mar–Dic 2026) hacia AI Engineering\n- **Proyecto estrella**: OpenClaw (AI personal assistant)\n- **Stack**: Python (principal, intermedio-avanz",
+    "summary": "---",
+    "namespace": "user_profile",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/lorenzorisamaristany/.claude/projects/-Users-lorenzorisamaristany-Documents/memory/user_profile.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1774730031846
+  }
+]
